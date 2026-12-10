@@ -11,7 +11,7 @@ from flask import Flask, request, jsonify
 from flask_cors import CORS
 
 # ======================= НАСТРОЙКИ =======================
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9073347951:AAHr5-Ul6WBgqXhoonJWcVD4Lt64rMDZ6VE")
 # Админы: ты и друг (можно переопределить через env ADMIN_IDS="1,2")
 ADMIN_IDS = [int(x) for x in os.environ.get("ADMIN_IDS", "7872184166,6795794125").split(",") if x.strip()]
 ADMIN_ID = ADMIN_IDS[0]
